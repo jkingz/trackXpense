@@ -13,7 +13,7 @@ A personal money manager you fill in yourself: checking and savings accounts, a 
 
 **[Live demo](https://trackxpense.jkingz.pro/)** (choose "Try the demo", no sign-up needed)
 
-<img src="docs/screenshots/landing.png" alt="The TrackXpense landing page with a sample ledger showing the total balance and budget left" width="900">
+<img src="docs/screenshots/tour.gif" alt="A scroll through the TrackXpense landing page: the balance preview, filling an entry from a receipt, weekly spending, and separate checking and savings accounts" width="900">
 
 </div>
 
